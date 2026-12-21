@@ -1,0 +1,15 @@
+# Стартовая проверка команд эмулятора
+help
+pwd
+ls /
+ls /home
+cat /welcome.txt
+rev /welcome.txt
+du /
+cd /home/student
+pwd
+ls
+unknown-command
+mkdir new_folder
+ls
+conf-dump

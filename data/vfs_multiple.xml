@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vfs name="multiple">
+  <file name="one.txt">one</file><file name="two.txt">two</file>
+  <directory name="docs"><file name="info.txt">information</file></directory>
+</vfs>

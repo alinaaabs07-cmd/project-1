@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vfs name="deep">
+  <directory name="level1"><directory name="level2"><directory name="level3">
+    <file name="deep.txt">Файл на третьем уровне</file>
+  </directory></directory></directory>
+</vfs>
